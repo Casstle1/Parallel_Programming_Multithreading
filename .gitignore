@@ -1,0 +1,24 @@
+# 创建并写入.gitignore内容
+@"
+# 编译产物
+*.o
+*.e
+*.out
+main
+test
+build/
+cmake-build-debug/
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 脚本文件（可选，根据需要保留）
+# *.sh
+"@ | Out-File -FilePath .gitignore -Encoding utf8
